@@ -1,1 +1,0 @@
-https://github.com/BNU-Comp-Edrick/BlueJ-PartA/tree/master/app01-lab-classes

@@ -3,7 +3,7 @@
 Being a part of a university that has a cybersecurity course will benefit me in becoming more independent in terms of planning out work, accomplishing what is expected of me, and learning new skills which will help me develop my knowledge with security and programming, enabling protection within an organization
 ## CO452 Lesson: Friday 10:30 Derek
 ## Course Work Assessment Part A
-1. [App01: LabClass]()   
+1. [App01: LabClass](https://github.com/BNU-Comp-Edrick/BlueJ-PartA/tree/master/app01-lab-classes)   
 2. [App02: Ticket Machine]()   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()

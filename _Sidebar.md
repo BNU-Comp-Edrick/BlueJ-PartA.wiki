@@ -5,5 +5,5 @@
 4. [App04: Stock Management](https://github.com/BNU-Comp-Edrick/BlueJ-PartA/tree/master/app04-products)
 
 ## Course Work Assessment Part B
-1. [App05: Stock Apps]()
+1. [App05: Stock Apps](https://github.com/BNU-Comp-Edrick/BlueJ-PartA/wiki/App05:-Stock-App)
 2. [App06: Zuul Game]()

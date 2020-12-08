@@ -61,12 +61,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 02 | Add Product | id = 112,<br/> Name = "gopro" | Product added | Product was added | the product was successfully added |
 | 03 | Add Product | id = 113,<br/> Name = "Nintendo Switch" | Product added | Product was added | the product was added successfully |
 | 04 | Add Product | id = 114,<br/> Name = "gaming pc" | Product added | Product was added | the product was successfully added |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product was added | the product wass successfully added |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product was added | the product was successfully added |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | an error message appeared | the test was sucessful, and there was an eroor message which appeared |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed | product was removed | the product was removed from the stock list |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | an error message appeared | the program was unable to remove a non existent product id |
-| 10 | Print All Products | Print Chosen | all products listed | all products in the stock list should appear | |
+| 10 | Print All Products | Print Chosen | all products listed | all products in the stock list should appear | all products were printed |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | 8 products were delivered | the delivery was successful |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | an error message appeared | it was unable to deliver a negative amount |
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | the product successfully sold 2 of its stock | the selling process was successful |   

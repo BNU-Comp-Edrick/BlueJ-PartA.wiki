@@ -81,4 +81,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Edrick/BlueJ-PartA/blob/master/app05-stock/testing8-17.txt)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+- There is no price for the products
+- There is no description of the products
+- It is unable to allow users to purchase the products
